@@ -1,0 +1,45 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+header {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    padding: 80px 0;
+}
+
+.card {
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+.price-tag {
+    font-weight: bold;
+    color: #1e3c72;
+    background: #eef2f7;
+    padding: 5px 15px;
+    border-radius: 10px;
+}
+
+.certificate-img {
+    border: 10px solid #fff;
+    transition: 0.4s;
+}
+
+.certificate-img:hover {
+    transform: scale(1.05);
+}
+
+.map-container iframe {
+    filter: grayscale(20%);
+    transition: 0.3s;
+}
+
+.map-container:hover iframe {
+    filter: grayscale(0%);
+}
